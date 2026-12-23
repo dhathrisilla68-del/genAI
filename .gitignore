@@ -12,3 +12,10 @@ venv/
 
 # Model checkpoints
 checkpoint-*/
+
+# Local databases
+vector_db/
+
+# Temporary files
+*.log
+local_output/
